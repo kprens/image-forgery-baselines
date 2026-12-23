@@ -1,0 +1,26 @@
+# Yarışma verisi: kurallar yeniden dağıtımı yasaklıyor, repoya girmemeli
+data/
+*.zip
+*.npy
+*.png
+
+# Kimlik bilgileri
+kaggle.json
+.env
+
+# Ortam
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Model ağırlıkları
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Notebook çıktıları
+outputs/
